@@ -12,7 +12,7 @@ Read time: approx. 8-10 mins
 6. [How to erase](#my-topic-title)
 7. [How to move things around](#my-topic-title)
 8. [Also good to know](#my-topic-title)
-9. [Conclusion](#my-topic-title)
+9. [What we learned](#my-topic-title)
 
 # What is reMarkable Paper Pro?
 reMarkable Paper Pro is an electronic notebook which enables you to take notes digitally, making it easier to save, transfer, and share those notes with others.
@@ -21,7 +21,7 @@ reMarkable Paper Pro is an electronic notebook which enables you to take notes d
 This document will provide a user who has already gone through the initial setup process of their reMarkable Paper Pro device with some basic but vital know-hows for performing key functions using their device's in-built tools.
 
 ## Handy to know before you get started:
-* The googly eye icon at the very top left corner of your notebook looks top-left-wards when your dock is open and bottom-right-wards when the dock's tucked away. Just tap it to open or close.
+The googly eye icon at the very top left corner of your notebook looks top-left-wards when your dock is open and bottom-right-wards when the dock's tucked away. Just tap it to open or close.
 
 ## How to (freehand) write/draw/paint:
 1. Select the writing tool icon from your dock.
@@ -39,11 +39,10 @@ This document will provide a user who has already gone through the initial setup
 5. You can hide the keyboard when you're done by tapping 'Close'.
 
 ## How to erase:
-1. Select the eraser icon.
-2. The spot eraser will be your default, along with a 'thin' level of thickness.
+1. Select the eraser icon. You can erase either by using the tip of your stylus as with all the other tools, or the opposite eraser end, depending on the level of bluntness you need.
+2. The spot eraser will be your default, along with a 'thin' level of thickness. If you tap the eraser icon once, it will select the spot eraser as your current tool. Tap the icon twice for further options.
 3. If you instead choose 'Selection eraser', you can erase a mark by circling it with the tip of your stylus. A broken line will appear until you complete your loop. Then, whatever falls inside your broken line will be erased.
 4. You can select 'Erase all' to completely clear your screen of all the marks you've made.
-5. Tip: You can erase either by using the tip of your stylus as with all the other tools, or the opposite eraser end, depending on the level of bluntness you need.
 
 ## How to move things around:
 1. Use the selection icon to move things around anywhere on the page.
@@ -51,10 +50,10 @@ This document will provide a user who has already gone through the initial setup
 3. Once you close your loop, you can drag that selection anywhere you want by tapping and holding it as you drag it along.
 4. You can also make a copy of you selection and then paste that somewhere else.
 5. You can also cut/delete your selection.
-6. Lastly, if you write out letters or words, you can convert that into text by tapping this option:
+6. Lastly, if you write out letters or words, you can convert that into text by tapping this option. (Keep in mind you'll need a wifi connection for this feature.)
 
 # Also good to know:
 Tool and function selection can be done using either your stylus or your finger. However, writing and drawing inside the body of the notebook will only work when you use your stylus.
 
-# Conclusion:
+# What we learned:
 You should now have a pretty good handle on how to get the most out of your reMarkable Paper Pro for all the basic tasks you'll want to use it for.
