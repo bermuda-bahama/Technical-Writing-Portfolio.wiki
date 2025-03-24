@@ -60,12 +60,19 @@ The googly eye icon at the very top left corner of your notebook looks top-left-
 4. You can select 'Erase all' to completely clear your screen of all the marks you've made.
 
 ## How to move things around:
-1. Use the selection icon to move things around anywhere on the page.
-2. Similar to the 'selection eraser', circle whatever you want to move with your stylus.
-3. Once you close your loop, you can drag that selection anywhere you want by tapping and holding it as you drag it along.
-4. You can also make a copy of you selection and then paste that somewhere else.
-5. You can also cut/delete your selection.
-6. Lastly, if you write out letters or words, you can convert that into text by tapping this option. (Keep in mind you'll need a wifi connection for this feature.)
+1. Use the selection icon to move things around anywhere on the page.<br>
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250324_005041560.png" width="350"><br>
+2. Similar to the 'selection eraser', circle whatever you want to move with your stylus.<br>
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_203515388.png" width="350"><br>
+3. Once you close your loop, you can drag that selection anywhere you want by tapping and holding it as you drag it along.<br>
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_203525624.png" width="350"><br>
+4. You can also make a copy of you selection by tapping the doubling icon and then paste that somewhere else.<br>
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_203554228.png" width="350">
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_203603845.png" width="350"><br>
+5. You can also cut/delete your selection by tapping the scissor icon.<br>
+6. Lastly, if you write out letters or words, you can convert that into text by tapping the text convert icon. (Keep in mind you'll need a wifi connection for this feature.)<br>
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_203801683.png" width="350">
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_203956044.png" width="350"><br>
 
 # Also good to know:
 Tool and function selection can be done using either your stylus or your finger. However, writing and drawing inside the body of the notebook will only work when you use your stylus.
