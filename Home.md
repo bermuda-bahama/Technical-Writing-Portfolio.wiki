@@ -43,13 +43,20 @@ The googly eye icon at the very top left corner of your notebook looks top-left-
 <img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_201832639.png" width="350"><br>
 2. 'Wide column' is the default column width option, but you can also choose 'Narrow column'.
 3. Once you tap 'Add text', a keyboard appears onscreen.  
-4. Type away!  
+4. Type away!<br>
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_201929418~2.png" width="350"><br>
 5. You can hide the keyboard when you're done by tapping 'Close'.
 
 ## How to erase:
-1. Select the eraser icon. You can erase either by using the tip of your stylus as with all the other tools, or the opposite eraser end, depending on the level of bluntness you need.
-2. The spot eraser will be your default, along with a 'thin' level of thickness. If you tap the eraser icon once, it will select the spot eraser as your current tool. Tap the icon twice for further options.
-3. If you instead choose 'Selection eraser', you can erase a mark by circling it with the tip of your stylus. A broken line will appear until you complete your loop. Then, whatever falls inside your broken line will be erased.
+1. Select the eraser icon. The spot eraser will be your default, along with a 'thin' level of thickness. If you tap the eraser icon once, it will select the spot eraser as your current tool. Tap the icon twice for further options.<br>
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_202231063.png" width="350"><br>
+2. You can erase either by using the tip of your stylus as with all the other tools, or the opposite eraser end, depending on the level of bluntness you need.<br>
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_202411114.png" width="350">
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_202437177.png" width="350"><br>
+3. If you instead choose 'Selection eraser', you can erase a mark by circling it with the tip of your stylus. A broken line will appear until you complete your loop. Then, whatever falls inside your broken line will be erased.<br>
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_202700095.png" width="350">
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_202752327.png" width="350">
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_202755299.png" width="350"><br>
 4. You can select 'Erase all' to completely clear your screen of all the marks you've made.
 
 ## How to move things around:
