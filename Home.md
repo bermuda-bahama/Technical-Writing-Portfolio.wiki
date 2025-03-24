@@ -1,7 +1,7 @@
 # reMarkable Paper Pro: A Quick Start Guide
 _Disclaimer: The following is only sample software documentation for the purposes of building up Bobby's technical writing portfolio. Bobby Bermudez is not affiliated with reMarkable in any way._  
   
-Read time: approx. 8-10 mins
+Reading time: approx. 8-10 mins
 
 # Quick jump-tos:
 1. [What is reMarkable Paper Pro?](#What-is-reMarkable-Paper-Pro?)
@@ -15,27 +15,35 @@ Read time: approx. 8-10 mins
 9. [What we learned](#my-topic-title)
 
 # What is reMarkable Paper Pro?
-reMarkable Paper Pro is an electronic notebook which enables you to take notes digitally, making it easier to save, transfer, and share those notes with others.
+reMarkable Paper Pro is an electronic notebook which enables you to take notes digitally, making it easier to save, transfer, and share those notes with others.  
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_201130557~2.png" width="350">  
 
 # What can I do using my reMarkable Paper Pro?
 This document will provide a user who has already gone through the initial setup process of their reMarkable Paper Pro device with some basic but vital know-hows for performing key functions using their device's in-built tools.
 
 ## Handy to know before you get started:
-The googly eye icon at the very top left corner of your notebook looks top-left-wards when your dock is open and bottom-right-wards when the dock's tucked away. Just tap it to open or close.
+The googly eye icon at the very top left corner of your notebook looks top-left-wards when your dock is open and bottom-right-wards when the dock's tucked away. Just tap it to open or close.  
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_201350484~2.png" width="350"> 
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_201354621~3.png" width="350"> 
+
 
 ## How to (freehand) write/draw/paint:
-1. Select the writing tool icon from your dock.
-2. The popup menu will give you the following writing tool options: ballpoint pen, fineliner, highlighter, pencil, mechanical pencil, calligraphy pen, marker, shader, or paintbrush.
-3. You can also select the thickness of your writing tool.
-4. And lastly, you can choose the color, which will vary depending on your selected writing tool.
-5. Note that the writing tool icon appears twice on your dock. This allows you to have two writing utensils ready to go back and forth from at as you work without having to switch tools so often.
-6. If you make a mistake, the undo and redo buttons can respectively get rid of or bring back a single stroke at a time.
+1. Select the writing tool icon from your dock.  
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_201656084~3.png" width="250"><br> 
+2. The popup menu will give you the following writing tool options: ballpoint pen, fineliner, highlighter, pencil, mechanical pencil, calligraphy pen, marker, shader, or paintbrush.  
+3. You can also select the thickness of your writing tool.  
+4. And lastly, you can choose the color, which will vary depending on your selected writing tool.  
+5. Note that the writing tool icon appears twice on your dock. This allows you to have two writing utensils ready to go back and forth from at as you work without having to switch tools so often.  
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_201758671.png" width="350"><br>
+6. If you make a mistake, the undo and redo buttons can respectively get rid of or bring back a single stroke at a time.<br>
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_234447120~2.png" width="350">
 
 ## How to type:
-1. Selecting the 'T' icon popup menu will let you add a text box.
+1. Selecting the 'T' icon popup menu will let you add a text box.  
+<img src="https://github.com/bermuda-bahama/Technical-Writing-Portfolio/blob/main/PXL_20250323_201832639.png" width="350"><br>
 2. 'Wide column' is the default column width option, but you can also choose 'Narrow column'.
-3. Once you tap 'Add text', a keyboard appears onscreen.
-4. Type away!
+3. Once you tap 'Add text', a keyboard appears onscreen.  
+4. Type away!  
 5. You can hide the keyboard when you're done by tapping 'Close'.
 
 ## How to erase:
